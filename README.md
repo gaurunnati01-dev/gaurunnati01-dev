@@ -58,7 +58,7 @@
 | :--- | :--- | :--- | :--- |
 | **K72 Agency UI Clone** | React, Tailwind CSS, HTML5 | `ACTIVE` | ![K72 Clone](./assets/k72-clone.png) |
 | **GTA-5 Gaming Landing Page** | React, Vite, Tailwind CSS | `ACTIVE` | ![GTA-5 Clone](./assets/gta5-clone.png) |
-| **Role-Based Task Management System** | React, Tailwind CSS, LocalStorage | `ACTIVE` | ![Task Management](./assets/task-management.png) |
+| [**Pravāha — Team & Task Management System**](https://github.com/gaurunnati01-dev/management-system-in-small-group) | React, Vite, Tailwind CSS, Node.js, Express | `ACTIVE` | ![Task Management](./assets/task-management.png) |
 | **UPI Sentinel Core — Fraud Detection** | Python, Flask, TensorFlow, Scikit-Learn | `BUILDING` | ![UPI Fraud Detection](./assets/upi-fraud-detection.png) |
 
 ---
