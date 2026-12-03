@@ -23,8 +23,8 @@
 
 ### 4. Self-Updating FDE Portfolio Engine (`gaurunnati01-dev.github.io`) · `BUILDING`
 * **Problem:** Static portfolios go stale unless repo ingestion and summarization run automatically in CI without leaking API keys or breaking on rate limits.
-* **Built:** Next.js static export (`output: 'export'`), GitHub Actions (`deploy-portfolio.yml`), GitHub REST API ingestion with commit-SHA caching (`data/cache.json`), and Groq Llama 3.3 summarization with hard description/README fallbacks.
-* **Outcome:** `5/5` unit & fallback resilience tests passing (`node --test`), `103 kB` First Load JS, `0` TypeScript errors; GitHub Pages deploy pending repo push.
+* **Built:** Next.js static export (`output: 'export'`), GitHub Actions (`deploy-portfolio.yml`), GitHub REST API ingestion with commit-SHA caching (`data/cache.json`), Groq Llama 3.3 summarization with hard description/README fallbacks, and curated project cards with **live deployment screenshots** (`public/images/projects/`).
+* **Outcome:** `5/5` unit & fallback resilience tests passing (`node --test`), `103 kB` First Load JS, `0` TypeScript errors; pushed to [`gaurunnati01-dev.github.io`](https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io) (Actions CI passing; awaiting Pages Source switch to GitHub Actions).
 
 ---
 
