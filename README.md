@@ -4,27 +4,62 @@
 
 ---
 
-## What I've Built
+## What I've Built (Live Screenshots & Repositories)
 
 ### 1. Aura — Mood-Based Music Player · `SHIPPED`
-* **Problem:** Combines browser-side facial expression & gesture scanning (`face-api.js`, `@mediapipe/hands`) with mood stations, genre filters, and a Music Companion chat drawer (`source private`).
-* **Built:** Client-side MediaPipe Hands & `face-api.js` mood detection, Socket.IO real-time sync, persistent audio player, and Render deployment.
-* **Outcome:** Live at [`aura-sync-music-player.onrender.com`](https://aura-sync-music-player.onrender.com/) (HTTP `200 OK`); formal accuracy/latency benchmarks not yet measured.
+* **Live App:** [`aura-sync-music-player.onrender.com`](https://aura-sync-music-player.onrender.com/) · *(source private)*
+* **Built:** Browser-side facial expression & gesture detection (`face-api.js`, `@mediapipe/hands`), Socket.IO real-time sync, mood stations, genre filters, persistent bottom audio player, and interactive Music Companion chat drawer.
+
+![Aura — Mood-Based Music Player](./assets/aura-sync-music-player.png)
+
+---
 
 ### 2. REJOUICE® — Interaction & Motion Clone · `SHIPPED`
-* **Problem:** Rebuilt an empty 1-commit placeholder repo into a faithful 10-interaction editorial motion study of `rejouice.com` without copying copyrighted brand video or images.
-* **Built:** Vite + React 19 + TypeScript (strict), Tailwind CSS v4, Lenis smooth scroll, `SplitType` + GSAP ScrollTrigger text reveals, scroll-reversing marquee, `clip-path` curtains, pinned horizontal work track, full-screen menu overlay, and GSAP snap counters across 12 reasoning commits.
-* **Outcome:** Live on Vercel at [`rejouice-six.vercel.app`](https://rejouice-six.vercel.app/) (HTTP `200 OK`); hero video reduced from `5.14 MB` to `1.09 MB` for mobile; JS bundle `131.00 kB` gzipped ([source repo](https://github.com/gaurunnati01-dev/UI-clone-of-rejouice-)).
+* **Live App:** [`rejouice-six.vercel.app`](https://rejouice-six.vercel.app) · **Repo:** [`gaurunnati01-dev/UI-clone-of-rejouice-`](https://github.com/gaurunnati01-dev/UI-clone-of-rejouice-)
+* **Built:** Vite + React 19 + TypeScript (strict), Tailwind CSS v4, Lenis smooth scroll, `SplitType` + GSAP ScrollTrigger text reveals, scroll-reversing marquee, `clip-path` curtains, pinned horizontal work track, full-screen menu overlay, and GSAP snap counters across 12 reasoning commits (`1.09 MB` Mixkit hero video, `131.00 kB` gzipped JS).
 
-### 3. my-3d-portfolio · `SHIPPED`
-* **Problem:** Interactive 3D developer portfolio built with React 19, Three.js (`@react-three/fiber`, `@react-three/drei`), GSAP, Lenis, and Tailwind CSS v4.
-* **Built:** Multi-section animated portfolio featuring Lenis smooth scrolling, `useProgress` loading gate, 3D planet scene, and contact sections.
-* **Outcome:** Live on Vercel at [`my-3d-portfolio-blond.vercel.app`](https://my-3d-portfolio-blond.vercel.app) (HTTP `200 OK`; [source repo](https://github.com/gaurunnati01-dev/my-3d-portfolio)).
+![REJOUICE Interaction & Motion Clone](./assets/rejouice-clone.png)
+
+---
+
+### 3. Interactive 3D Developer Portfolio (`my-3d-portfolio`) · `SHIPPED`
+* **Live App:** [`my-3d-portfolio-blond.vercel.app`](https://my-3d-portfolio-blond.vercel.app) · **Repo:** [`gaurunnati01-dev/my-3d-portfolio`](https://github.com/gaurunnati01-dev/my-3d-portfolio)
+* **Built:** Multi-section 3D developer portfolio built with React 19, Three.js (`@react-three/fiber`, `@react-three/drei`), GSAP, Lenis smooth scroll, and Tailwind CSS v4.
+
+![Interactive 3D Developer Portfolio](./assets/my-3d-portfolio.jpg)
+
+---
 
 ### 4. Self-Updating FDE Portfolio Engine (`gaurunnati01-dev.github.io`) · `BUILDING`
-* **Problem:** Static portfolios go stale unless repo ingestion and summarization run automatically in CI without leaking API keys or breaking on rate limits.
-* **Built:** Next.js static export (`output: 'export'`), GitHub Actions (`deploy-portfolio.yml`), GitHub REST API ingestion with commit-SHA caching (`data/cache.json`), Groq Llama 3.3 summarization with hard description/README fallbacks, and curated project cards with **live deployment screenshots** (`public/images/projects/`).
-* **Outcome:** `5/5` unit & fallback resilience tests passing (`node --test`), `103 kB` First Load JS, `0` TypeScript errors; pushed to [`gaurunnati01-dev.github.io`](https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io) (Actions CI passing; awaiting Pages Source switch to GitHub Actions).
+* **Repo:** [`gaurunnati01-dev/gaurunnati01-dev.github.io`](https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io) · **Target URL:** [`gaurunnati01-dev.github.io`](https://gaurunnati01-dev.github.io/)
+* **Built:** Next.js static export (`output: 'export'`), GitHub Actions (`deploy-portfolio.yml`), GitHub REST API ingestion with commit-SHA caching (`data/cache.json`), Groq Llama 3.3 summarization with hard description/README fallbacks, and live project screenshots (`5/5` tests passing, `103 kB` First Load JS, `0` TypeScript errors).
+
+---
+
+### 5. Locomotive Scroll & Parallax Experience · `ACTIVE`
+* **Repo:** [`gaurunnati01-dev/locomotive-scroll-website`](https://github.com/gaurunnati01-dev/locomotive-scroll-website)
+* **Built:** Smooth scrolling and parallax motion web experience using HTML5, CSS3, and JavaScript.
+
+![Locomotive Scroll & Parallax Experience](./assets/locomotive-effect.png)
+
+---
+
+### 6. Demo Portfolio & Responsive Web Showcase · `ACTIVE`
+* **Repo:** [`gaurunnati01-dev/demo-portfolio`](https://github.com/gaurunnati01-dev/demo-portfolio)
+* **Built:** Mobile-first responsive web layouts and landing page showcases crafted with HTML5 and CSS3.
+
+![Demo Portfolio & Responsive Web Showcase](./assets/demo-portfolio.png)
+
+---
+
+### 7. Additional Portfolio Works *(from `it-s-me` Archive / Private Repos)*
+
+| Project | Stack | Status | Preview |
+| :--- | :--- | :--- | :--- |
+| **K72 Agency UI Clone** | React, Tailwind CSS, HTML5 | `ACTIVE` | ![K72 Clone](./assets/k72-clone.png) |
+| **GTA-5 Gaming Landing Page** | React, Vite, Tailwind CSS | `ACTIVE` | ![GTA-5 Clone](./assets/gta5-clone.png) |
+| **Role-Based Task Management System** | React, Tailwind CSS, LocalStorage | `ACTIVE` | ![Task Management](./assets/task-management.png) |
+| **UPI Sentinel Core — Fraud Detection** | Python, Flask, TensorFlow, Scikit-Learn | `BUILDING` | ![UPI Fraud Detection](./assets/upi-fraud-detection.png) |
 
 ---
 
