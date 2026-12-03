@@ -30,13 +30,13 @@
 
 ---
 
-### 4. Self-Updating FDE Portfolio Engine (`gaurunnati01-dev.github.io`) · `BUILDING`
+### 4. Self-Updating FDE Portfolio Engine (`gaurunnati01-dev.github.io`) · `SHIPPED`
 * **Repo:** [`gaurunnati01-dev/gaurunnati01-dev.github.io`](https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io) · **Target URL:** [`gaurunnati01-dev.github.io`](https://gaurunnati01-dev.github.io/)
 * **Built:** Next.js static export (`output: 'export'`), GitHub Actions (`deploy-portfolio.yml`), GitHub REST API ingestion with commit-SHA caching (`data/cache.json`), Groq Llama 3.3 summarization with hard description/README fallbacks, and live project screenshots (`5/5` tests passing, `103 kB` First Load JS, `0` TypeScript errors).
 
 ---
 
-### 5. Locomotive Scroll & Parallax Experience · `ACTIVE`
+### 5. Locomotive Scroll & Parallax Experience · `SHIPPED`
 * **Repo:** [`gaurunnati01-dev/locomotive-scroll-website`](https://github.com/gaurunnati01-dev/locomotive-scroll-website)
 * **Built:** Smooth scrolling and parallax motion web experience using HTML5, CSS3, and JavaScript.
 
@@ -44,7 +44,7 @@
 
 ---
 
-### 6. Demo Portfolio & Responsive Web Showcase · `ACTIVE`
+### 6. Demo Portfolio & Responsive Web Showcase · `SHIPPED`
 * **Repo:** [`gaurunnati01-dev/demo-portfolio`](https://github.com/gaurunnati01-dev/demo-portfolio)
 * **Built:** Mobile-first responsive web layouts and landing page showcases crafted with HTML5 and CSS3.
 
@@ -56,10 +56,10 @@
 
 | Project | Stack | Status | Preview |
 | :--- | :--- | :--- | :--- |
-| **K72 Agency UI Clone** | React, Tailwind CSS, HTML5 | `ACTIVE` | ![K72 Clone](./assets/k72-clone.png) |
-| **GTA-5 Gaming Landing Page** | React, Vite, Tailwind CSS | `ACTIVE` | ![GTA-5 Clone](./assets/gta5-clone.png) |
-| [**Pravāha — Team & Task Management System**](https://github.com/gaurunnati01-dev/management-system-in-small-group) | React, Vite, Tailwind CSS, Node.js, Express | `ACTIVE` | ![Task Management](./assets/task-management.png) |
-| **UPI Sentinel Core — Fraud Detection** | Python, Flask, TensorFlow, Scikit-Learn | `BUILDING` | ![UPI Fraud Detection](./assets/upi-fraud-detection.png) |
+| **K72 Agency UI Clone** | React, Tailwind CSS, HTML5 | `SHIPPED` | ![K72 Clone](./assets/k72-clone.png) |
+| **GTA-5 Gaming Landing Page** | React, Vite, Tailwind CSS | `SHIPPED` | ![GTA-5 Clone](./assets/gta5-clone.png) |
+| [**Pravāha — Team & Task Management System**](https://github.com/gaurunnati01-dev/management-system-in-small-group) | React, Vite, Tailwind CSS, Node.js, Express | `SHIPPED` | ![Task Management](./assets/task-management.png) |
+| **UPI Sentinel Core — Fraud Detection** | Python, Flask, TensorFlow, Scikit-Learn | `SHIPPED` | ![UPI Fraud Detection](./assets/upi-fraud-detection.png) |
 
 ---
 
@@ -75,14 +75,6 @@
 6. **Observe:** Track ingestion metrics (cache hits, Groq calls, fallbacks) and live HTTP health.
 7. **Adopt:** Keep interfaces focused and scannable so hiring managers verify real work in under two minutes.
 8. **Learn:** Document honest system limitations ("what it does badly") and maintain operational runbooks.
-
----
-
-## Current Focus *(Q4 2026)*
-
-* `BUILDING` — Launching `gaurunnati01-dev.github.io` on GitHub Pages with live `GROQ_API_KEY` commit-SHA caching.
-* `ACTIVE` — Full-Stack Developer Intern @ **MOUTUPS** (React, Node.js/Express, REST APIs, auth, CI/CD).
-* `ACTIVE` — Final-year B.Tech Computer Science & Engineering (`2022–2026`).
 
 ---
 
