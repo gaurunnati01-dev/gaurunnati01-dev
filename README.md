@@ -63,8 +63,10 @@
 ---
 
 ### 8. Self-Updating FDE Portfolio Engine (`gaurunnati01-dev.github.io`) · `SHIPPED`
-* **Repo:** [`gaurunnati01-dev/gaurunnati01-dev.github.io`](https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io) · **Target URL:** [`gaurunnati01-dev.github.io`](https://gaurunnati01-dev.github.io/)
+* **Live App:** [`gaurunnati01-dev.github.io`](https://gaurunnati01-dev.github.io/) · **Repo:** [`gaurunnati01-dev/gaurunnati01-dev.github.io`](https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io)
 * **Built:** Next.js static export (`output: 'export'`), GitHub Actions (`deploy-portfolio.yml`), GitHub REST API ingestion with commit-SHA caching (`data/cache.json`), and Groq Llama 3.3 summarization with deterministic description/README fallbacks (`5/5` tests passing, `103 kB` First Load JS, `0` TypeScript errors).
+
+![Self-Updating FDE Portfolio Engine](./assets/gaurunnati01-dev-github-io.png)
 
 ---
 
