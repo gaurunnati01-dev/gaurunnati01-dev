@@ -52,10 +52,11 @@
 
 ---
 
-### 7. Additional Portfolio Works *(from `it-s-me` Archive / Private Repos)*
+### 7. Additional Portfolio Works *(Active & Private / Archive Repos)*
 
 | Project | Stack | Status | Preview |
 | :--- | :--- | :--- | :--- |
+| **Interactive Developer Portfolio (`it-s-me`)** | React, Vite, Tailwind CSS, Three.js | `ACTIVE` | — |
 | **K72 Agency UI Clone** | React, Tailwind CSS, HTML5 | `SHIPPED` | ![K72 Clone](./assets/k72-clone.png) |
 | **GTA-5 Gaming Landing Page** | React, Vite, Tailwind CSS | `SHIPPED` | ![GTA-5 Clone](./assets/gta5-clone.png) |
 | [**Pravāha — Team & Task Management System**](https://github.com/gaurunnati01-dev/management-system-in-small-group) | React, Vite, Tailwind CSS, Node.js, Express | `SHIPPED` | ![Task Management](./assets/task-management.png) |
