@@ -38,9 +38,9 @@
 
 ---
 
-### 5. U-GAUR — Everyday E-Commerce & Instant Delivery App · `LIVE`
-* **Live App:** [`chaudhary-mobile-centre.vercel.app`](https://chaudhary-mobile-centre.vercel.app/) · **Repo:** [`gaurunnati01-dev/MobileApp`](https://github.com/gaurunnati01-dev/MobileApp)
-* **Built:** Amazon/Flipkart-inspired storefront (`React 18`, `DummyJSON API`, `Material UI v5`, `Framer Motion`, `React Router v6`, `Context API`) with SF Pro Display typography, warm editorial surface palette, Pond Ripple + Photo Trail + 3D Book Flip hero scenes, pincode SLA/COD checks, and a 2-product spec comparison tray (`243.69 kB` gzipped `main.js`).
+### 5. U-GAUR — Everyday E-Commerce & Instant Delivery App · `CODE ONLY`
+* **Repo:** [`gaurunnati01-dev/MobileApp`](https://github.com/gaurunnati01-dev/MobileApp) *(redeploying on Vercel as `u-gaur`)*
+* **Built:** Amazon/Flipkart-inspired storefront (`React 18`, `DummyJSON 194-Product API`, `India Postal Pincode API`, `Material UI v5`, `Framer Motion`, `React Router v6`, `Context API`) with SF Pro Display typography, Pond Ripple + Photo Trail + 3D Book Flip hero scenes, Lightning Deals countdown, variant selectors (`Storage / Size / Color`), Wishlist/Orders drawers, pincode SLA/COD checks, and 2-product spec comparison tray (`242.63 kB` gzipped `main.js`).
 
 ![U-GAUR — Everyday E-Commerce & Instant Delivery App](./assets/mobile-app.png)
 
