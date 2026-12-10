@@ -30,9 +30,9 @@
 
 ---
 
-### 4. Pravāha (प्रवाह) — Team & Task Management System · `CODE ONLY`
-* **Repo:** [`gaurunnati01-dev/management-system-in-small-group`](https://github.com/gaurunnati01-dev/management-system-in-small-group) *(Render Blueprint `render.yaml` committed)*
-* **Built:** Full-stack role-based operations portal (`React 19`, `Vite`, `Tailwind CSS`, `Node.js`, `Express`) unifying finite-state Task delegation, Leaves & Permits, Issues & Blockers, and Shared Documents under JWT + refresh rotation and RBAC/BOLA guards (`19/19` Jest integration tests passing in `4.66s`, `87.90 kB` gzipped JS).
+### 4. Pravāha (प्रवाह) — Team & Task Management System · `LIVE`
+* **Live App:** [`pravaha-management-system.onrender.com`](https://pravaha-management-system.onrender.com/) *(first load ~40s on Render free tier)* · **Repo:** [`gaurunnati01-dev/management-system-in-small-group`](https://github.com/gaurunnati01-dev/management-system-in-small-group)
+* **Built:** Full-stack role-based operations portal (`React 19`, `Vite`, `Tailwind CSS`, `Node.js`, `Express`) unifying finite-state Task delegation, Leaves & Permits, Issues & Blockers, Shared Documents, 1-click Demo Sign-In, KPI summary strip, and CSV exports under JWT + refresh rotation and RBAC/BOLA guards (`19/19` Jest integration tests passing in `8.72s`, `88.57 kB` gzipped JS).
 
 ![Pravāha — Team & Task Management System](./assets/task-management.png)
 
