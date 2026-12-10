@@ -14,9 +14,9 @@
 
 ---
 
-### 2. Interactive 3D Developer Portfolio (`it-s-me`) · `CODE ONLY`
-* **Repo:** [`gaurunnati01-dev/it-s-me`](https://github.com/gaurunnati01-dev/it-s-me)
-* **Built:** Interactive 3D & motion portfolio built with `React 19`, `Three.js` (`@react-three/fiber`, `@react-three/drei`), `Motion`, `GSAP`, `cobe`, and `Tailwind CSS v4`, featuring a cursor-tracked 3D astronaut parallax hero and searchable project modal explorer (`12.19 kB` gzipped CSS, `437.32 kB` gzipped JS).
+### 2. Interactive 3D Developer Portfolio (`it-s-me`) · `LIVE`
+* **Live App:** [`it-s-me-eight.vercel.app`](https://it-s-me-eight.vercel.app/) · **Repo:** [`gaurunnati01-dev/it-s-me`](https://github.com/gaurunnati01-dev/it-s-me)
+* **Built:** Interactive 3D & motion portfolio built with `React 19`, `Three.js` (`@react-three/fiber`, `@react-three/drei`), `Motion`, `GSAP`, `cobe`, and `Tailwind CSS v4`, featuring a cursor-tracked 3D astronaut parallax hero and searchable project modal explorer (`12.19 kB` gzipped CSS, `436.22 kB` gzipped JS).
 
 ![Interactive Developer Portfolio (it-s-me)](./assets/it-s-me.png)
 
@@ -49,7 +49,7 @@
 ## UI Studies, 3D & Creative Clones
 
 <details>
-<summary>Expand UI Studies &amp; Archived Prototypes (6 Projects)</summary>
+<summary>Expand UI Studies &amp; Archived Prototypes (5 Projects)</summary>
 
 <br/>
 
@@ -60,7 +60,6 @@
 | **Editorial Swiss-Grid Study (`demo-portfolio`)** | HTML5, CSS3, Tailwind CSS | `CODE ONLY` | [`Repo`](https://github.com/gaurunnati01-dev/demo-portfolio) | ![Demo Portfolio](./assets/demo-portfolio.png) |
 | **Locomotive Scroll & Parallax Study** | HTML5, CSS3, Vanilla JS | `CODE ONLY` | [`Repo`](https://github.com/gaurunnati01-dev/locomotive-scroll-website) | ![Locomotive Study](./assets/locomotive-effect.png) |
 | **K72 Agency Grid UI Study** | React, Tailwind CSS, HTML5 | `PRIVATE / ARCHIVE` | *Archived local UI study* | ![K72 Study](./assets/k72-clone.png) |
-| **UPI Sentinel Core — Fraud Prototype** | Python, Flask, TensorFlow, SHAP | `PRIVATE / ARCHIVE` | *Source & dataset pending publication* | ![UPI Prototype](./assets/upi-fraud-detection.png) |
 
 </details>
 
