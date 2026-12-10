@@ -38,11 +38,11 @@
 
 ---
 
-### 5. Chaudhary Mobile Centre — E-Commerce & Repair App · `LIVE`
+### 5. U-GAUR — Everyday E-Commerce & Instant Delivery App · `LIVE`
 * **Live App:** [`chaudhary-mobile-centre.vercel.app`](https://chaudhary-mobile-centre.vercel.app/) · **Repo:** [`gaurunnati01-dev/MobileApp`](https://github.com/gaurunnati01-dev/MobileApp)
-* **Built:** Multi-route mobile device store and repair booking web app built with `React 18`, `Material UI v5`, `Framer Motion`, `React Router v6`, `React Slick`, and `Axios`, featuring dark/light theming, animated offer slider, category filters, and cart/checkout state (`257.88 kB` gzipped `main.js`).
+* **Built:** Amazon/Flipkart-inspired storefront (`React 18`, `DummyJSON API`, `Material UI v5`, `Framer Motion`, `React Router v6`, `Context API`) with SF Pro Display typography, warm editorial surface palette, Pond Ripple + Photo Trail + 3D Book Flip hero scenes, pincode SLA/COD checks, and a 2-product spec comparison tray (`243.69 kB` gzipped `main.js`).
 
-![Chaudhary Mobile Centre — E-Commerce & Repair App](./assets/mobile-app.png)
+![U-GAUR — Everyday E-Commerce & Instant Delivery App](./assets/mobile-app.png)
 
 ---
 
