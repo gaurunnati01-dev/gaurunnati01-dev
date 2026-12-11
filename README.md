@@ -40,9 +40,9 @@
 
 ---
 
-### 5. U-GAUR — Everyday E-Commerce & Instant Delivery App · `CODE ONLY`
-* **Repo:** [`gaurunnati01-dev/MobileApp`](https://github.com/gaurunnati01-dev/MobileApp) *(redeploying on Vercel as `u-gaur`)*
-* **Built:** Amazon/Flipkart-inspired storefront (`React 18`, `DummyJSON 194-Product API`, `India Postal Pincode API`, `Material UI v5`, `Framer Motion`, `React Router v6`, `Context API`) with SF Pro Display typography, Pond Ripple + Photo Trail + 3D Book Flip hero scenes, Lightning Deals countdown, variant selectors (`Storage / Size / Color`), Wishlist/Orders drawers, pincode SLA/COD checks, and 2-product spec comparison tray (`242.63 kB` gzipped `main.js`).
+### 5. U-GAUR — Everyday E-Commerce & Instant Delivery App · `LIVE`
+* **Live App:** [`ugaur.vercel.app`](https://ugaur.vercel.app/) · **Repo:** [`gaurunnati01-dev/MobileApp`](https://github.com/gaurunnati01-dev/MobileApp)
+* **Built:** Amazon/Flipkart-inspired marketplace (`React 18`, `DummyJSON 194-Product API`, `India Postal Pincode API`, `Material UI v5`, `Framer Motion`, `React Router v6`, `Context API`) with SF Pro Display typography, Pond Ripple + Photo Trail + 3D Book Flip hero scenes, Lightning Deals, variant selectors (`Storage / Size / Color`), live pincode SLA/COD verification, 2-product spec comparison tray, and an interactive Payment Gateway (UPI QR Intent, Luhn-validated Card/RuPay, Netbanking, 3DS OTP & Failure/Retry idempotency, GST Invoice, and Live Order Tracking).
 
 ![U-GAUR — Everyday E-Commerce & Instant Delivery App](./assets/mobile-app.png)
 
@@ -84,9 +84,9 @@
 
 ## Experience & Target Roles
 
-* **Full-Stack Intern — Moutups (Bangalore · Remote)** *(Completed · Aug 2025 – Oct 2026)*: Built responsive React / React Native UI flows, 7+ Node.js/Express & Python backend integrations, and production fixes across live PWA and recruiter apps.
+* **Full-Stack Intern — Moutups (Bangalore)** *(Completed · Aug 2025 – Oct 2026)*: Built responsive React / React Native UI flows, 7+ Node.js/Express & Python backend integrations, and production fixes across live PWA and recruiter apps.
 * **B.Tech CSE — AKTU** *(2022 – 2026, CGPA 7.45/10)*: Coursework in DSA, DBMS, OS, Computer Networks, Software Engineering, and ML.
-* **Seeking Full-Time Roles:** **SDE · Fullstack Developer · AI Engineer · Forward Deployed Engineer (FDE)** — Immediate joiner, remote or relocation (Bangalore / pan-India).
+* **Seeking Full-Time Roles:** **SDE · Fullstack Developer · AI Engineer · Forward Deployed Engineer (FDE)** — Immediate joiner · Bangalore / pan-India.
 
 ---
 
