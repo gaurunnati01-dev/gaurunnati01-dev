@@ -1,6 +1,8 @@
 # Unnati Gaur
 
-**Fullstack Developer · AI Engineer · Forward Deployed Engineer** — Building and operating fullstack web applications, browser computer-vision tools, and CI-automated portfolios under free-tier constraints with honest failure boundaries.
+**SDE · Fullstack Developer · AI Engineer · Forward Deployed Engineer (FDE)** — B.Tech CSE '26 & former Full-Stack Intern at **Moutups** (completed). Building and operating production fullstack web applications, browser computer-vision & LLM workflows, and CI-automated portfolios under free-tier constraints with honest failure boundaries.
+
+> **Status:** Completed Full-Stack Internship @ Moutups (Aug 2025 – Oct 2026) · **Open to full-time SDE, Fullstack Developer, AI Engineer & FDE roles** *(Immediate Joiner)*
 
 ---
 
@@ -77,6 +79,14 @@
 6. **Observe:** Track ingestion cache telemetry, HTTP health, and cold-start behavior candidly.
 7. **Adopt:** Keep interfaces progressive and scannable so reviewers verify real work quickly.
 8. **Learn:** Document honest system limitations and retire/prune weak or risky clones.
+
+---
+
+## Experience & Target Roles
+
+* **Full-Stack Intern — Moutups (Bangalore · Remote)** *(Completed · Aug 2025 – Oct 2026)*: Built responsive React / React Native UI flows, 7+ Node.js/Express & Python backend integrations, and production fixes across live PWA and recruiter apps.
+* **B.Tech CSE — AKTU** *(2022 – 2026, CGPA 7.45/10)*: Coursework in DSA, DBMS, OS, Computer Networks, Software Engineering, and ML.
+* **Seeking Full-Time Roles:** **SDE · Fullstack Developer · AI Engineer · Forward Deployed Engineer (FDE)** — Immediate joiner, remote or relocation (Bangalore / pan-India).
 
 ---
 
